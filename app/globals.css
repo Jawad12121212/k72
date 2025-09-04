@@ -24,3 +24,7 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.preloader-spinner {
+  border-top-color: #4a90e2; /* A nice blue color for the spinner */
+}
